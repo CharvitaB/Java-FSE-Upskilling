@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Modern JavaScript Features</title>
+
+</head>
+
+<body>
+
+    <h1>Modern JavaScript</h1>
+
+    <div id="output"></div>
+
+
+    <script>
+
+        const eventDetails = {
+
+            name : "Music Festival",
+
+            date : "15 June 2026",
+
+            location : "City Hall"
+        };
+
+
+        // Destructuring
+
+        const {name, date, location} = eventDetails;
+
+
+        // Default Parameter
+
+        function showEvent(eventName = "Unknown Event"){
+
+            return eventName;
+        }
+
+
+        // Spread Operator
+
+        let events = [
+
+            "Music Festival",
+
+            "Food Carnival"
+        ];
+
+
+        let copiedEvents = [...events];
+
+
+        document.getElementById("output").innerHTML +=
+
+        `<p>Event : ${name}</p>`;
+
+        document.getElementById("output").innerHTML +=
+
+        `<p>Date : ${date}</p>`;
+
+        document.getElementById("output").innerHTML +=
+
+        `<p>Location : ${location}</p>`;
+
+        document.getElementById("output").innerHTML +=
+
+        `<p>${showEvent()}</p>`;
+
+        document.getElementById("output").innerHTML +=
+
+        `<p>${copiedEvents}</p>`;
+
+    </script>
+
+</body>
+
+</html>

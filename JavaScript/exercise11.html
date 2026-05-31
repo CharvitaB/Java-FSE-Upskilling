@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Working with Forms</title>
+
+    <style>
+
+        body{
+
+            font-family: Arial;
+
+            margin: 20px;
+        }
+
+        input, select{
+
+            padding: 8px;
+
+            margin-top: 10px;
+        }
+
+        .error{
+
+            color: red;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Event Registration Form</h1>
+
+    <form id="registerForm">
+
+        <input type="text"
+               name="username"
+               placeholder="Enter Name">
+
+        <br><br>
+
+        <input type="email"
+               name="email"
+               placeholder="Enter Email">
+
+        <br><br>
+
+        <select name="event">
+
+            <option value="">Choose Event</option>
+
+            <option>Music Festival</option>
+
+            <option>Food Carnival</option>
+
+        </select>
+
+        <br><br>
+
+        <button type="submit">
+
+            Register
+
+        </button>
+
+    </form>
+
+    <p class="error" id="errorMessage"></p>
+
+
+    <script>
+
+        document.getElementById("registerForm")
+
+        .addEventListener("submit", function(event){
+
+            event.preventDefault();
+
+
+            let form = event.target;
+
+            let name = form.elements["username"].value;
+
+            let email = form.elements["email"].value;
+
+            let selectedEvent = form.elements["event"].value;
+
+
+            if(name == "" || email == "" || selectedEvent == ""){
+
+                document.getElementById("errorMessage").innerHTML =
+
+                "Please fill all fields";
+            }
+
+            else{
+
+                document.getElementById("errorMessage").innerHTML =
+
+                "Registration Successful";
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>

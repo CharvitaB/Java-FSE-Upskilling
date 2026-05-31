@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Arrays and Methods</title>
+
+</head>
+
+<body>
+
+    <h1>Community Events</h1>
+
+    <div id="output"></div>
+
+
+    <script>
+
+        let events = [
+
+            "Music Festival",
+
+            "Food Carnival",
+
+            "Dance Show"
+        ];
+
+
+        // push()
+
+        events.push("Workshop on Baking");
+
+
+        document.getElementById("output").innerHTML +=
+
+        "<h3>All Events</h3>";
+
+
+        events.forEach(function(event){
+
+            document.getElementById("output").innerHTML +=
+
+            `<p>${event}</p>`;
+        });
+
+
+        // filter()
+
+        let musicEvents = events.filter(function(event){
+
+            return event.includes("Music");
+        });
+
+
+        document.getElementById("output").innerHTML +=
+
+        "<h3>Music Events</h3>";
+
+
+        musicEvents.forEach(function(event){
+
+            document.getElementById("output").innerHTML +=
+
+            `<p>${event}</p>`;
+        });
+
+
+        // map()
+
+        let formattedEvents = events.map(function(event){
+
+            return "Event : " + event;
+        });
+
+
+        document.getElementById("output").innerHTML +=
+
+        "<h3>Formatted Events</h3>";
+
+
+        formattedEvents.forEach(function(event){
+
+            document.getElementById("output").innerHTML +=
+
+            `<p>${event}</p>`;
+        });
+
+    </script>
+
+</body>
+
+</html>

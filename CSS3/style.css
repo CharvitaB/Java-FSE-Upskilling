@@ -1,0 +1,20 @@
+/* Paragraph Styles */
+
+p{
+
+    color: rgb(18, 18, 223);
+    font-size: 20px;
+}
+
+
+/* Heading Styles */
+
+h2{
+
+    color: rgb(187, 196, 62);
+}
+
+
+::-ms-thumb ::first-letter
+:target-within ::-moz-focus-outer
+:-moz-placeholder color: green;

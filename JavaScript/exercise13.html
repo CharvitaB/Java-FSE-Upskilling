@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Debugging and Testing</title>
+
+    <style>
+
+        body{
+
+            font-family: Arial;
+
+            margin: 20px;
+        }
+
+        input{
+
+            padding: 8px;
+
+            margin-top: 10px;
+        }
+
+        button{
+
+            padding: 10px;
+
+            margin-top: 15px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Debug Registration</h1>
+
+    <input type="text"
+           id="username"
+           placeholder="Enter Name">
+
+    <br>
+
+    <button onclick="submitForm()">
+
+        Submit
+
+    </button>
+
+    <p id="message"></p>
+
+
+    <script>
+
+        console.log("Exercise 13 Loaded");
+
+
+        function submitForm(){
+
+            console.log("Submit Button Clicked");
+
+
+            let name =
+
+            document.getElementById("username").value;
+
+
+            console.log("Entered Name :", name);
+
+
+            if(name == ""){
+
+                console.log("Validation Failed");
+
+                document.getElementById("message").innerHTML =
+
+                "Please enter your name";
+            }
+
+            else{
+
+                console.log("Validation Success");
+
+                document.getElementById("message").innerHTML =
+
+                "Registration Successful";
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>

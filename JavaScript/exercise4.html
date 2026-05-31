@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Functions and Closures</title>
+
+</head>
+
+<body>
+
+    <h1>Community Events</h1>
+
+    <div id="result"></div>
+
+
+    <script>
+
+        let events = [
+
+            {
+                name : "Music Festival",
+                category : "Music"
+            },
+
+            {
+                name : "Food Carnival",
+                category : "Food"
+            },
+
+            {
+                name : "Dance Show",
+                category : "Dance"
+            }
+
+        ];
+
+
+        // Add Event Function
+
+        function addEvent(eventName, category){
+
+            events.push({
+
+                name : eventName,
+                category : category
+            });
+        }
+
+
+        // Register User Function
+
+        function registerUser(userName){
+
+            return userName + " registered successfully";
+        }
+
+
+        // Filter Function
+
+        function filterEventsByCategory(category, callback){
+
+            let filteredEvents = events.filter(
+
+                event => event.category == category
+            );
+
+            callback(filteredEvents);
+        }
+
+
+        // Closure Example
+
+        function registrationCounter(){
+
+            let count = 0;
+
+            return function(){
+
+                count++;
+
+                return count;
+            }
+        }
+
+
+        let musicRegistration = registrationCounter();
+
+        console.log(musicRegistration());
+
+        console.log(musicRegistration());
+
+
+        // Callback Function
+
+        function displayEvents(filteredEvents){
+
+            filteredEvents.forEach(function(event){
+
+                document.getElementById("result").innerHTML +=
+
+                `<p>${event.name}</p>`;
+            });
+        }
+
+
+        addEvent("Rock Concert", "Music");
+
+
+        document.getElementById("result").innerHTML +=
+
+        `<p>${registerUser("Rahul")}</p>`;
+
+
+        filterEventsByCategory("Music", displayEvents);
+
+    </script>
+
+</body>
+
+</html>

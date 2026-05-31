@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Conditionals Loops and Error Handling</title>
+
+</head>
+
+<body>
+
+    <h1>Upcoming Events</h1>
+
+    <div id="eventList"></div>
+
+
+    <script>
+
+        let events = [
+
+            {
+                name : "Music Festival",
+                seats : 20,
+                status : "upcoming"
+            },
+
+            {
+                name : "Food Carnival",
+                seats : 0,
+                status : "full"
+            },
+
+            {
+                name : "Sports Meet",
+                seats : 15,
+                status : "upcoming"
+            }
+
+        ];
+
+
+        events.forEach(function(event){
+
+            if(event.status == "upcoming" && event.seats > 0){
+
+                document.getElementById("eventList").innerHTML +=
+
+                `<p>
+                    ${event.name} - Seats Available :
+                    ${event.seats}
+                </p>`;
+            }
+
+            else{
+
+                document.getElementById("eventList").innerHTML +=
+
+                `<p>
+                    ${event.name} is not available
+                </p>`;
+            }
+
+        });
+
+
+        function registerEvent(eventName){
+
+            try{
+
+                let selectedEvent = events.find(
+
+                    event => event.name == eventName
+                );
+
+                if(selectedEvent.seats <= 0){
+
+                    throw "No seats available";
+                }
+
+                selectedEvent.seats--;
+
+                alert("Registration successful");
+
+            }
+
+            catch(error){
+
+                alert(error);
+            }
+
+        }
+
+
+        registerEvent("Music Festival");
+
+    </script>
+
+</body>
+
+</html>

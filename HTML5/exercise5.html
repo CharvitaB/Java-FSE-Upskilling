@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Event Registration Form</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background-color: #f2f2f2;
+            margin: 20px;
+        }
+
+        form{
+            background-color: white;
+            padding: 20px;
+            width: 400px;
+            border-radius: 5px;
+        }
+
+        input, select, textarea{
+            width: 100%;
+            padding: 8px;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+
+        button{
+            background-color: green;
+            color: white;
+            padding: 10px;
+            border: none;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Event Registration</h1>
+
+    <form onsubmit="showMessage(); return false;">
+
+        <label>Name</label>
+
+        <input type="text"
+               placeholder="Enter your name"
+               required
+               autofocus>
+
+
+        <label>Email</label>
+
+        <input type="email"
+               placeholder="Enter your email"
+               required>
+
+
+        <label>Select Date</label>
+
+        <input type="date" required>
+
+
+        <label>Event Type</label>
+
+        <select required>
+
+            <option value="">Choose Event</option>
+            <option>Music Event</option>
+            <option>Sports Event</option>
+            <option>Food Festival</option>
+
+        </select>
+
+
+        <label>Message</label>
+
+        <textarea rows="5"
+                  placeholder="Enter your message"></textarea>
+
+
+        <button type="submit">
+            Register
+        </button>
+
+        <br><br>
+
+        <output id="result"></output>
+
+    </form>
+
+
+    <script>
+
+        function showMessage(){
+
+            document.getElementById("result").innerHTML =
+            "Registration submitted successfully";
+        }
+
+    </script>
+
+</body>
+
+</html>

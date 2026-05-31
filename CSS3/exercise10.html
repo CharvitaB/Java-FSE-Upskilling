@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Responsive Web Design</title>
+
+    <style>
+
+        body{
+
+            font-family: Arial;
+
+            margin: 0;
+
+            padding: 0;
+        }
+
+
+        nav{
+
+            background-color: darkblue;
+
+            padding: 15px;
+
+            display: flex;
+
+            gap: 20px;
+        }
+
+
+        nav a{
+
+            color: white;
+
+            text-decoration: none;
+        }
+
+
+        .container{
+
+            padding: 20px;
+        }
+
+
+        img{
+
+            width: 40vw;
+
+            height: auto;
+
+            border: 2px solid black;
+        }
+
+
+        p{
+
+            font-size: 20px;
+        }
+
+
+        /* Media Query */
+
+        @media screen and (max-width: 768px){
+
+            nav{
+
+                flex-direction: column;
+            }
+
+
+            img{
+
+                width: 80vw;
+            }
+
+
+            p{
+
+                font-size: 16px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+
+        <a href="#">Home</a>
+
+        <a href="#">Events</a>
+
+        <a href="#">Contact</a>
+
+    </nav>
+
+
+    <div class="container">
+
+        <h1>Community Event Portal</h1>
+
+        <img src="https://picsum.photos/500/300"
+             alt="Event Image">
+
+
+        <p>
+
+            This page demonstrates responsive web design using
+            media queries in CSS3.
+
+        </p>
+
+    </div>
+
+</body>
+
+</html>

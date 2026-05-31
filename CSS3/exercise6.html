@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Link and List Styling</title>
+
+    <style>
+
+        body{
+
+            font-family: Arial;
+
+            margin: 20px;
+        }
+
+
+        /* Navigation List */
+
+        ul{
+
+            list-style-type: none;
+
+            padding: 0;
+        }
+
+
+        li{
+
+            display: inline;
+
+            margin-right: 20px;
+
+            padding: 10px;
+        }
+
+
+        /* Link Styles */
+
+        a:link{
+
+            color: blue;
+
+            text-decoration: none;
+        }
+
+
+        a:hover{
+
+            color: red;
+        }
+
+
+        a:active{
+
+            color: green;
+        }
+
+
+        a:visited{
+
+            color: purple;
+        }
+
+
+        /* Event List */
+
+        .eventList{
+
+            list-style-type: square;
+
+            list-style-position: inside;
+
+            margin-top: 20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Community Event Portal</h1>
+
+
+    <!-- Navigation Menu -->
+
+    <ul>
+
+        <li><a href="#">Home</a></li>
+
+        <li><a href="#">Events</a></li>
+
+        <li><a href="#">Contact</a></li>
+
+    </ul>
+
+
+    <h2>Upcoming Events</h2>
+
+
+    <!-- Styled List -->
+
+    <ul class="eventList">
+
+        <li>Music Festival</li>
+
+        <li>Sports Meet</li>
+
+        <li>Food Carnival</li>
+
+    </ul>
+
+</body>
+
+</html>

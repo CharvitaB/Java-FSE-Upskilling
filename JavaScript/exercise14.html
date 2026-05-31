@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>jQuery and Frameworks</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+
+        body{
+
+            font-family: Arial;
+
+            margin: 20px;
+        }
+
+        .eventCard{
+
+            width: 250px;
+
+            padding: 20px;
+
+            background-color: lightblue;
+
+            border: 2px solid black;
+
+            margin-top: 20px;
+        }
+
+        button{
+
+            padding: 10px;
+
+            margin-top: 10px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Community Event Portal</h1>
+
+    <button id="registerBtn">
+
+        Register
+
+    </button>
+
+    <br>
+
+    <button id="hideBtn">
+
+        Fade Out
+
+    </button>
+
+    <button id="showBtn">
+
+        Fade In
+
+    </button>
+
+
+    <div class="eventCard">
+
+        Music Festival Event
+
+    </div>
+
+
+    <p>
+
+        Frameworks like React and Vue help in building
+        large applications more efficiently and improve
+        component reusability.
+
+    </p>
+
+
+    <script>
+
+        $("#registerBtn").click(function(){
+
+            alert("Registration Successful");
+        });
+
+
+        $("#hideBtn").click(function(){
+
+            $(".eventCard").fadeOut();
+        });
+
+
+        $("#showBtn").click(function(){
+
+            $(".eventCard").fadeIn();
+        });
+
+    </script>
+
+</body>
+
+</html>

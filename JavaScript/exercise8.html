@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Event Handling</title>
+
+    <style>
+
+        body{
+
+            font-family: Arial;
+
+            margin: 20px;
+        }
+
+        button{
+
+            padding: 10px;
+
+            margin-top: 10px;
+        }
+
+        input, select{
+
+            padding: 8px;
+
+            margin-top: 10px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Community Event Portal</h1>
+
+
+    <!-- Register Button -->
+
+    <button onclick="registerEvent()">
+
+        Register
+
+    </button>
+
+    <p id="message"></p>
+
+
+    <!-- Category Filter -->
+
+    <br><br>
+
+    <label>Select Category</label>
+
+    <br>
+
+    <select onchange="filterCategory(this.value)">
+
+        <option value="">Choose</option>
+
+        <option value="Music">Music</option>
+
+        <option value="Food">Food</option>
+
+        <option value="Sports">Sports</option>
+
+    </select>
+
+    <p id="categoryResult"></p>
+
+
+    <!-- Search -->
+
+    <br>
+
+    <label>Search Event</label>
+
+    <br>
+
+    <input type="text"
+           id="searchBox"
+           onkeydown="searchEvent()"
+           placeholder="Type event name">
+
+
+    <p id="searchResult"></p>
+
+
+    <script>
+
+        function registerEvent(){
+
+            document.getElementById("message").innerHTML =
+
+            "Registration Successful";
+        }
+
+
+        function filterCategory(category){
+
+            document.getElementById("categoryResult").innerHTML =
+
+            "Selected Category : " + category;
+        }
+
+
+        function searchEvent(){
+
+            let text =
+
+            document.getElementById("searchBox").value;
+
+            document.getElementById("searchResult").innerHTML =
+
+            "Searching for : " + text;
+        }
+
+    </script>
+
+</body>
+
+</html>

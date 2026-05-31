@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Debug and Test with DevTools</title>
+
+    <style>
+
+        body{
+
+            font-family: Arial;
+
+            margin: 20px;
+        }
+
+
+        .container{
+
+            width: 60%;
+
+            padding: 20px;
+
+            background-color: lightblue;
+
+            border: 2px solid black;
+        }
+
+
+        img{
+
+            width: 300px;
+
+            margin-top: 20px;
+        }
+
+
+        button{
+
+            padding: 10px;
+
+            margin-top: 15px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Community Event Portal</h1>
+
+        <p id="message">
+
+            Resize the screen and inspect styles using DevTools.
+
+        </p>
+
+        <img src="https://picsum.photos/300/200"
+             alt="Event Image">
+
+        <br>
+
+        <button onclick="changeText()">
+
+            Click Here
+
+        </button>
+
+    </div>
+
+
+    <script>
+
+        console.log("CSS Exercise 11 Loaded Successfully");
+
+
+        function changeText(){
+
+            document.getElementById("message").innerHTML =
+
+            "Text changed successfully";
+
+            console.log("Button Clicked");
+        }
+
+    </script>
+
+</body>
+
+</html>
